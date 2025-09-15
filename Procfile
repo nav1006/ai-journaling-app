@@ -1,1 +1,1 @@
-web: python journal_api_production.py
+web: python api_production.py
